@@ -1,4 +1,4 @@
-# eCarve Privacy Policy
+# eCarve Privacy Policy 
 
 **Last Updated: July 21, 2026**
 
